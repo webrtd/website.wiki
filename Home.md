@@ -11,6 +11,9 @@ If you need assistance or have additional questions, please contact
 the national webmaster of Round Table Denmark at web@rtd.dk or National
 President at lf@rtd.dk
 
+## Guidelines
+A set of guidelines have been built to aid new administrators building and maintaining their system. Find it under "Pages" and "Guidelines"
+
 ## Status
 The system is currently in use on several locations:
 
