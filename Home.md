@@ -20,7 +20,7 @@ The system is currently in use on several locations:
 ### Live
 * Round Table Denmark, www.rtd.dk
 * Round Table Norway, www.rtn.no
+* Ladies Circle Norway, www.ladiescircle.no
 
 ### Coming soon
-* Ladies Circle Norway, www.ladiescircle.no
-* Round Table Seychelles
+* Extable Norway
