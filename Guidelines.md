@@ -3,4 +3,4 @@
 * [Guide to country and district pages](https://drive.google.com/file/d/0B92F47QODuKXcU8xMlRzOEFMejA/view?usp=sharing)
 * [Guide to scripts and modules](https://drive.google.com/file/d/0B92F47QODuKXUU8wVkVXRVBrUzQ/view?usp=sharing)
 * [Guide to translation and skinning](https://drive.google.com/file/d/0B92F47QODuKXaUpDbnh1WGJ3OUk/view?usp=sharing)
-* [Database tables in RT Web System](https://drive.google.com/open?id=0B92F47QODuKXeExERmJtaE1WRGM)
+* [Database tables in RT Web System](https://drive.google.com/a/rtd.dk/file/d/0B92F47QODuKXeExERmJtaE1WRGM/view?usp=sharing)
